@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    font-family: Arial;
+}
+.navbar{
+    height: 60px;
+    background-color:#0F1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    height: 40px ;
+    width: 130px;
+}
+.logo{
+    background-image:url("amazon_PNG25.png");
+    background-size: cover;
+    height: 45px;
+    width: 100%;
+}
+.border{
+    border: 1px solid transparent;
+}
+.border :hover{
+    border: 2px solid white;
+}
+
+/* box 2 */
+.add-one {
+    color: cccccc;
+    font-size: 0.8rem;      
+    margin-left: 16px;
+}
+.add-two {
+font-size: 1rem;
+margin-left: 3px;
+
+}
+.nav-icon {
+    display: flex;
+    align-items: center;
+    margin-left: 2px;
+}
+/* box 3 */
+.nav-search {
+    display: flex;
+    width: 620px;
+    height: 40px;
+    background-color:skyblue
+    border-radius: 4px;
+    justify-content : space-evenely;
+
+
+}
+.search-icon {
+    background-color: #fedb68;
+    width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    color: #0F1111;
+}
+.search-select {
+    width: 50px;
+    background-color:#F3F3F3;
+    text-align: center;
+    border-bottom-left-radius: 4px;
+    border-top-left-radius: 4px;
+    border: none;
+}
+.search-input{
+    padding: 7px 10px 10px 0px;
+    width: 100%;
+    border: none;
+    font-size: 1rem;
+    
+}
+
+/* box 4 */
+span{
+    font-size: 12px;
+}
+.nav-second{
+    font-size: 14px;
+    font-weight: 700;
+}
+/* b0x 6 */
+.nav-cart i{
+    font-size: 30px;
+}
+    
+    
+.nav-cart{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/* PANEL */
+.panel{
+    display: flex;
+    background-color: #222f3d;
+    height: 40px;
+    color: white;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.panel-All{
+
+font-size: 14px;
+
+
+}
+.panel-ops p {
+    display:inline; 
+    margin-left: 20px;
+}
+.panel-ops {
+    
+    font-size: 14px;
+    width: 70%;
+}
+.panel-deals{
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* HERO SECTION */
+
+.hero-section {
+    background-image: url(hero-section.jpg);
+    background-size: cover;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.hero-msg {
+    background-color: white;
+    height: 40px;
+    color: black;
+     display: flex; 
+    justify-content: center;
+     align-items: center;
+     width: 80%;
+     margin-bottom: 20px;
+    
+}
+.hero-msg a {
+    color: #007185;
+}
+/* SHOP SECTION' */
+.shop-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+       background-color: #e2e7e6;
+}
+
+.box {
+    height: 400px;
+    width: 23%;
+    border: none;
+    background-color: white;
+    margin-top: 1rem;
+
+
+}
+
+
+
+.box-img {
+    height: 300px;
+    background-size:cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+
+}
+.box-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.box-content p{
+    color: #007185;
+    font-size: 13px;
+}
+
+/* footer */
+
+footer{
+    margin-top: 15px;
+}
+.foot-panel1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+.foot-panel2{
+    display: flex;
+    background-color: #222f3d;
+    height: 300px;
+    color: white;
+    justify-content: space-evenly;
+}
+ul a{
+    display: block;
+    font-size: 14px;
+    margin-top: 10px;
+    color: #dddddd;
+}
+.foot-panel2 p{
+    font-size: 16px;
+    font-weight: 700;
+    margin: 6px 0px 14px;
+
+}
+.foot-panel3 {
+    background-color: #222f3d;
+    border: 0.5px solid black;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.logo {
+    background-image:url("amazon_PNG25.png");
+    background-size: cover;
+    height: 45px;
+    width: 10%;
+}
+
+.foot-panel4{
+    color: white;
+    background-color: #131a22;
+    width: 100%;
+    height: 80px;
+       font-size: 0.7rem;
+   text-align: center;
+    
+}
+.pages {
+ 
+    padding-top: 25px;
+    
+    
+}
+.pages a {
+    margin-left: 15px;
+
+}
+.copyright {
+   
+   margin-top: 5px;
+}
